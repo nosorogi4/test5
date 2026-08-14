@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#070a14">
+  <title>test5 — Web App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="background">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="stars"></div>
+  </div>
+
+  <main class="app">
+    <header class="hero">
+      <div class="robot">
+        <div class="robot-antenna"></div>
+        <div class="robot-face">
+          <span></span><span></span>
+        </div>
+      </div>
+      <h1>test5</h1>
+      <div class="divider"><i></i></div>
+      <h2>Добро пожаловать!</h2>
+      <p>Выберите нужный раздел<br>для продолжения</p>
+    </header>
+
+    <section class="menu" aria-label="Главное меню">
+      <button class="menu-card profile" data-action="profile">
+        <span class="icon">👤</span>
+        <span class="label">Профиль</span>
+        <span class="arrow">›</span>
+      </button>
+
+      <button class="menu-card info" data-action="info">
+        <span class="icon">🎮</span>
+        <span class="label">Инфо</span>
+        <span class="arrow">›</span>
+      </button>
+
+      <button class="menu-card settings" data-action="settings">
+        <span class="icon">⚙️</span>
+        <span class="label">Настройки</span>
+        <span class="arrow">›</span>
+      </button>
+    </section>
+
+    <footer>💜 <span>Сделано с душой</span></footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="close" id="closeModal" aria-label="Закрыть">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
